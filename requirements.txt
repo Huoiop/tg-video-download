@@ -1,0 +1,8 @@
+# 运行依赖
+# 安装：pip install -r requirements.txt
+# 说明：PySocks 已不再使用，代理改由 python-socks 实现（Telethon 1.46 内置集成）
+Telethon==1.46.0
+python-socks==3.2.2
+qrcode==8.2
+# Telethon 的 C 加速加密模块。缺少时会退化到很慢的实现，下载会被 CPU 限制在 1~2 MB/s
+cryptg==0.6.1
